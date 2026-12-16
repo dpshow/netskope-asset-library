@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#081a59">
+<meta name="description" content="Explore a field marketing asset library concept for Netskope. Preview sample event flyers, social posts and signage.">
+<title>Asset library · Netskope</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script defer src="icons.js"></script>
+<script defer src="art.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a href="#catalog" class="skip">Skip to templates</a>
+<header class="top"><div class="wrap">
+  <a href="./" class="logo" aria-label="Netskope library home"><img src="img/logo.png" width="156" height="30" alt="Netskope"></a>
+  <nav aria-label="Main navigation">
+    <button data-tab="library" aria-current="page"><i data-ico="LayoutGrid"></i>Library</button>
+    <button data-tab="saved"><i data-ico="Bookmark"></i>Saved<span id="savedCount"></span></button>
+    <button data-tab="review"><i data-ico="ClipboardCheck"></i>In review</button>
+  </nav>
+  <button class="guide" id="guide"><i data-ico="CircleHelp"></i><span>Demo guide</span></button>
+</div></header>
+<section class="hero"><div class="wrap">
+  <div class="drawing"><div class="net"></div><img src="img/yes.png" alt="" fetchpriority="high"></div>
+  <div class="headline">
+   <div class="eyebrow"><span></span>Field marketing</div>
+   <h1 id="title">Asset <em>library</em></h1>
+   <div class="find"><i data-ico="Search"></i><input type="search" id="query" aria-label="Search library" placeholder="Search templates, formats or keywords…" autocomplete="off" maxlength="120"><kbd>/</kbd><button id="clean" hidden aria-label="Clear search"><i data-ico="X"></i></button></div>
+  </div>
+</div></section>
+<main class="wrap content" id="catalog">
+  <aside id="filters" aria-label="Filters">
+    <div class="filter-top"><h2><i data-ico="SlidersHorizontal"></i>Filters</h2><button class="textbtn" data-clear>Reset all</button><button id="hideFilters" aria-label="Close filters"><i data-ico="X"></i></button></div>
+    <div id="facets"></div><div class="mobile-bottom"><button class="primary" id="applyFilters"></button></div>
+  </aside>
+  <section class="results" aria-label="Template results">
+    <div class="categories" id="categories" role="group" aria-label="Asset type"></div>
+    <div id="activeFilters"></div>
+    <div class="toolbar">
+      <button id="showFilters" class="outline"><i data-ico="SlidersHorizontal"></i> Filters <span id="nfilters"></span></button>
+      <div id="count" aria-live="polite"></div>
+      <label class="order"><i data-ico="ArrowUpDown"></i><select id="sort" aria-label="Sort templates">
+        <option value="default">Featured</option><option value="name">Name A–Z</option><option value="variations">Most variations</option><option value="priority">By priority</option>
+      </select><i data-ico="ChevronDown"></i></label>
+      <div class="views" role="group" aria-label="View mode"><button data-layout="grid" aria-label="Grid view" aria-pressed="true"><i data-ico="Grid2X2"></i></button><button data-layout="list" aria-label="List view" aria-pressed="false"><i data-ico="List"></i></button></div>
+    </div>
+    <div id="cards" class="cards"></div>
+    <noscript>Please enable JavaScript to explore the library.</noscript>
+  </section>
+</main>
+<footer class="wrap"><span>Netskope &nbsp; / &nbsp; Field marketing</span><span>Interactive prototype by D&amp;P · Sample content</span></footer>
+<dialog id="drawer" aria-label="Filter templates"></dialog>
+<dialog id="preview" aria-labelledby="asset-title"></dialog>
+<dialog id="help" aria-labelledby="help-title">
+  <div class="help-inner">
+    <button class="close" data-close aria-label="Close guide"><i data-ico="X"></i></button>
+    <div class="eyebrow"><span></span>Interactive demo</div>
+    <h2 id="help-title">Find the right flyer</h2>
+    <p>One event flyer has 20 variations. Try finding the navy A4 version with a partner logo and a QR code.</p>
+    <ol><li><b>Filter the library</b> by size, color, branding and QR code.</li><li><b>Open a preview</b> to check the status, switch versions or choose a matching back.</li><li><b>Download a sample</b> or try editing the event details. Save a template to revisit it on this device.</li></ol>
+    <button class="primary" id="example">Try the example filters <i data-ico="ArrowRight"></i></button>
+    <p class="fine">All designs, dates and reviews are illustrative. Edits stay in this browser. This prototype does not connect to a live Canva workspace.</p>
+  </div>
+</dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
